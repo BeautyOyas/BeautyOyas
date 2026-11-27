@@ -20,10 +20,15 @@ I have a background in Chemical Engineering and am currently transitioning into 
 - IT Infrastructure and Support
 - Cloud Security
 - Open Source Technologies
+- ##  Technologies & Tools
+
+- **Operating Systems:** Windows, Linux (Ubuntu)
+- **Identity & Access Management:** Microsoft Entra ID
+- **Version Control & Collaboration:** GitHub
 
 ##  Open Source
 
-I'm exploring open-source communities, learning how collaborative projects work, and looking forward to contributing to meaningful projects.
+I am exploring open-source communities, learning how collaborative projects work, and looking forward to contributing to meaningful projects.
 
 ## Connect with Me
 
