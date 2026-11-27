@@ -1,10 +1,31 @@
-- 👋 Hi, I’m @BeautyOyas
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# Hi, I am Beauty 
 
-<!---
-BeautyOyas/BeautyOyas is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I am an aspiring Microsoft 365 Administrator with an interest in Cloud Technologies, IT Infrastructure and Open Source.
+
+I have a background in Chemical Engineering and am currently transitioning into technology, building my technical skills through hands-on learning, practical exercises and community contributions.
+
+##  Currently Learning
+
+- Microsoft 365 Administration
+- Microsoft Entra ID
+- Cloud Computing and Infrastructure
+- Linux Fundamentals
+- Git and GitHub
+- Open Source Contributions
+
+##  Areas of Interest
+
+- Microsoft 365 and Cloud Administration
+- Identity and Access Management
+- IT Infrastructure and Support
+- Cloud Security
+- Open Source Technologies
+
+##  Open Source
+
+I'm exploring open-source communities, learning how collaborative projects work, and looking forward to contributing to meaningful projects.
+
+## Connect with Me
+
+- GitHub: [@beautyoyas](https://github.com/beautyoyas)
+- LinkedIn:(https://www.linkedin.com/in/beauty-oyagbarha-45299236b/)- 
